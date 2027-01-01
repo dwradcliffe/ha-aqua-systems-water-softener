@@ -34,8 +34,10 @@ The integration never changes the softener's settings.
 
 ## Installation
 
-With HACS: add this repository as a custom repository (type: Integration), install
-it, and restart Home Assistant. Or copy `custom_components/aqua_systems` into your
+In Home Assistant 2026.11 or later, go to **Settings > Marketplace** and add
+`dwradcliffe/ha-aqua-systems-water-softener` as a custom repository (type:
+Integration). In older versions, do the same in HACS. Install it, then restart Home
+Assistant. Or copy `custom_components/aqua_systems` into your
 `config/custom_components` directory and restart.
 
 Then go to **Settings > Devices & services > Add integration**, choose **Aqua Systems
@@ -59,3 +61,9 @@ uv run python scripts/probe.py --live   # also request and print live reports
 
 It prompts for your login, or reads `AQUA_EMAIL` and `AQUA_PASSWORD`. Redaction is by
 known field name, so check the output before sharing it.
+
+## License
+
+The code is under the [MIT license](LICENSE). The Aqua Systems name and logo belong to
+Aqua Systems; they are used here only to identify the product, and the license does not
+cover them.
