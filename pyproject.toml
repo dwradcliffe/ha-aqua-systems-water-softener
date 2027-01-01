@@ -1,0 +1,30 @@
+[project]
+name = "ha-aqua-systems-water-softener"
+version = "0.1.0"
+description = "Home Assistant integration for Aqua Systems Wi-Fi water softeners"
+requires-python = ">=3.14.2"
+
+[dependency-groups]
+dev = [
+  # Match homeassistant/package_constraints.txt, which pip/uv do not see.
+  "habluetooth==7.1.2",
+  "bleak==3.0.2",
+  "paho-mqtt",
+  "pytest-homeassistant-custom-component",
+  "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC"]
+ignore = ["E501"]

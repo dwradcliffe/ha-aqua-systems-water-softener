@@ -1,0 +1,13 @@
+{
+  "domain": "aqua_systems",
+  "name": "Aqua Systems Water Softener",
+  "codeowners": ["@dwradcliffe"],
+  "config_flow": true,
+  "documentation": "https://github.com/dwradcliffe/ha-aqua-systems-water-softener",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/dwradcliffe/ha-aqua-systems-water-softener/issues",
+  "loggers": ["custom_components.aqua_systems"],
+  "requirements": ["paho-mqtt>=2.1.0"],
+  "version": "0.1.0"
+}

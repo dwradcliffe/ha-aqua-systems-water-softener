@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Use the same login as the Aqua Systems WiFi app or wifi.ilovemywater.com.",
+        "data": { "email": "Email", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "title": "Log in again",
+        "description": "The login for {email} was rejected. Enter the current password.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the Aqua Systems service",
+      "invalid_auth": "The email or password was rejected",
+      "no_devices": "There are no water softeners on this account",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This account is already set up",
+      "reauth_successful": "Logged in again"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": { "name": "Cloud connection" },
+      "regenerating": { "name": "Regeneration" },
+      "low_salt": { "name": "Low salt" },
+      "no_draw": { "name": "Brine draw" },
+      "service_due": { "name": "Service due" }
+    },
+    "button": {
+      "start_regeneration": { "name": "Start regeneration" }
+    },
+    "sensor": {
+      "flow_rate": { "name": "Flow rate" },
+      "remaining_capacity": { "name": "Remaining capacity" },
+      "max_capacity": { "name": "Maximum capacity" },
+      "used_since_regeneration": { "name": "Water used since regeneration" },
+      "days_since_regeneration": { "name": "Days since regeneration" },
+      "days_remaining": { "name": "Days until forced regeneration" },
+      "average_daily_usage": { "name": "Average daily usage" },
+      "peak_daily_usage": { "name": "Peak daily usage" },
+      "regeneration_cycle": {
+        "name": "Regeneration cycle",
+        "state": {
+          "idle": "Idle",
+          "backwash": "Backwash",
+          "brine_draw": "Brine draw",
+          "rinse": "Rinse",
+          "rapid_rinse": "Rapid rinse",
+          "refill": "Refill"
+        }
+      },
+      "regeneration_remaining": { "name": "Regeneration remaining" },
+      "peak_flow": { "name": "Recent peak flow" },
+      "error_count": { "name": "Error count" },
+      "last_error": { "name": "Last error" },
+      "rssi": { "name": "Wi-Fi signal" }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": { "message": "The Aqua Systems login was rejected" },
+    "update_failed": { "message": "Could not update from Aqua Systems: {error}" },
+    "already_regenerating": { "message": "A regeneration is already running" },
+    "not_connected": { "message": "The live connection to the softener is down, so the command was not sent" }
+  }
+}
