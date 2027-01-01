@@ -6,9 +6,9 @@ with the "Aqua Systems WiFi" app and <https://wifi.ilovemywater.com>.
 Unofficial, and not affiliated with Aqua Systems. It uses the same undocumented
 cloud API as the web portal, so a change on their side can break it.
 
-> **Status: early.** Login, capacity, usage and diagnostics have been checked against
-> a real Smart Choice GenII. A non-zero flow rate, a running regeneration, alerts and
-> the start button have not; those follow the portal's JavaScript.
+> **Status: early.** Login, flow rate, capacity, usage and diagnostics have been checked
+> against a real Smart Choice GenII. A running regeneration, alerts and the start button
+> have not; those follow the portal's JavaScript.
 
 ## Entities
 
